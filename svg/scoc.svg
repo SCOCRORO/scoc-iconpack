@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <title>SCOC</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#13161E"/>
+      <stop offset="1" stop-color="#07080B"/>
+    </linearGradient>
+    <linearGradient id="mGrad" x1="10" y1="0" x2="54" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0066B1"/>
+      <stop offset="0.52" stop-color="#00A0E9"/>
+      <stop offset="1" stop-color="#E4002B"/>
+    </linearGradient>
+    <linearGradient id="violetRed" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#E4002B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="#252A36" stroke-width="1.5"/>
+  <path d="M16 4 H48" stroke="url(#mGrad)" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+  <path d="M15.4 47.6 A22 22 0 1 1 48.6 47.6" fill="none" stroke="url(#mGrad)" stroke-width="7.2" stroke-linecap="round"/>
+  <line x1="32" y1="34" x2="45" y2="21" stroke="#F4F5F7" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="32" cy="34" r="4.6" fill="#F4F5F7"/>
+
+</svg>

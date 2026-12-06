@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <title>NBTEvo Tool</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#13161E"/>
+      <stop offset="1" stop-color="#07080B"/>
+    </linearGradient>
+    <linearGradient id="mGrad" x1="10" y1="0" x2="54" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0066B1"/>
+      <stop offset="0.52" stop-color="#00A0E9"/>
+      <stop offset="1" stop-color="#E4002B"/>
+    </linearGradient>
+    <linearGradient id="violetRed" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#E4002B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="#252A36" stroke-width="1.5"/>
+  <rect x="14" y="2" width="36" height="2.6" rx="1.3" fill="#F59E0B"/>
+  <!-- ECU Microchip pins -->
+  <g stroke="#9CA3AF" stroke-width="2.5" stroke-linecap="round">
+    <line x1="23" y1="9" x2="23" y2="14"/>
+    <line x1="32" y1="9" x2="32" y2="14"/>
+    <line x1="41" y1="9" x2="41" y2="14"/>
+    <line x1="23" y1="44" x2="23" y2="49"/>
+    <line x1="32" y1="44" x2="32" y2="49"/>
+    <line x1="10" y1="22" x2="15" y2="22"/>
+    <line x1="10" y1="30" x2="15" y2="30"/>
+    <line x1="10" y1="38" x2="15" y2="38"/>
+    <line x1="49" y1="22" x2="54" y2="22"/>
+    <line x1="49" y1="30" x2="54" y2="30"/>
+  </g>
+  <rect x="15" y="14" width="34" height="30" rx="5.2" fill="#11131A" stroke="#F4F5F7" stroke-width="3.2"/>
+  <!-- Amber key/flash core -->
+  <circle cx="27.5" cy="29" r="5.6" fill="none" stroke="#F59E0B" stroke-width="3.1"/>
+  <path d="M33.2 29 H42 M38.8 29 V33.5" fill="none" stroke="#F59E0B" stroke-width="3.1" stroke-linecap="round"/>
+  <!-- Signature SCOC M-stripes -->
+  <g transform="translate(43, 49.5) skewX(-14)">
+    <rect x="0" y="0" width="3.3" height="7" rx="0.8" fill="#0066B1"/>
+    <rect x="4.8" y="0" width="3.3" height="7" rx="0.8" fill="#00A0E9"/>
+    <rect x="9.6" y="0" width="3.3" height="7" rx="0.8" fill="#E4002B"/>
+  </g>
+</svg>
