@@ -12,6 +12,7 @@ Iconițe unitare pentru ecosistemul **SCOC** (`#08090B` carbon squircle + benzi 
 | **NBTEvo Tool** | Amber `#F59E0B` (Chip ECU + cheie) | `ico/nbtevo-tool.ico` | `svg/nbtevo-tool.svg` |
 | **iDrive Emulator** | Emerald `#10B981` (Controller + display) | `ico/idrive-emulator.ico` | `svg/idrive-emulator.svg` |
 | **SCOC Effects** | Violet→Red `#A855F7→#E4002B` (Sparkle) | `ico/scoc-effects.ico` | `svg/scoc-effects.svg` |
+| **ScocCode** | Lime `#A3E635` (Mufă OBD-II + semnal diagnoză) | `ico/scoccode.ico` | `svg/scoccode.svg` |
 
 Fiecare `.ico` conține mărimile `16, 24, 32, 48, 64, 128, 256` px, iar `png/<app>/` conține variante RGBA transparente la `16..512` px.
 Deschide `preview.html` în browser pentru galeria interactivă.

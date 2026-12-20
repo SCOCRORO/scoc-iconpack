@@ -192,6 +192,24 @@ ICONS = [
   <circle cx="20" cy="17" r="2.3" fill="#00A0E9"/>""",
         ),
     },
+    {
+        "id": "scoccode",
+        "name": "ScocCode",
+        "role": "BMW Diagnostics & Coding (Android)",
+        "accent": "#A3E635",
+        "svg": wrap_svg(
+            "ScocCode",
+            '<rect x="14" y="2" width="36" height="2.6" rx="1.3" fill="#A3E635"/>',
+            """  <!-- OBD-II socket: the D-shaped 16-pin port under the dash -->
+  <path d="M14.5 12.5 H49.5 Q52.6 12.5 51.9 15.6 L48.2 32.2 Q47.6 34.5 45.2 34.5 H18.8 Q16.4 34.5 15.8 32.2 L12.1 15.6 Q11.4 12.5 14.5 12.5 Z" fill="#10131B" stroke="#F4F5F7" stroke-width="3.2" stroke-linejoin="round"/>
+  <g fill="#A3E635">
+    <circle cx="20.5" cy="19.5" r="2.1"/><circle cx="27.5" cy="19.5" r="2.1"/><circle cx="36.5" cy="19.5" r="2.1"/><circle cx="43.5" cy="19.5" r="2.1"/>
+    <circle cx="22" cy="27.5" r="2.1"/><circle cx="28.7" cy="27.5" r="2.1"/><circle cx="35.3" cy="27.5" r="2.1"/><circle cx="42" cy="27.5" r="2.1"/>
+  </g>
+  <!-- Diagnostic trace read from the port -->
+  <path d="M11 48 H20 L23.5 42 L28 54 L31.5 46 L33.5 48 H38" fill="none" stroke="#A3E635" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>""",
+        ),
+    },
 ]
 
 for icon in ICONS:
@@ -276,7 +294,7 @@ for icon in ICONS:
 
 # Build visual comparison sheet (dark & light strips, 128px + 32px)
 cols = 4
-rows = 2
+rows = (len(ICONS) + cols - 1) // cols
 cell_w, cell_h = 260, 210
 sheet = Image.new("RGBA", (cols * cell_w, rows * cell_h + 120), (11, 13, 18, 255))
 draw = ImageDraw.Draw(sheet)
@@ -304,7 +322,7 @@ draw.text((26, bar_y + 10), "Windows Taskbar / Desktop 32px comparison:", fill=(
 for idx, icon in enumerate(ICONS):
     iid = icon["id"]
     small = Image.open(PNG_DIR / iid / f"{iid}-32.png").convert("RGBA")
-    tx = 26 + idx * 120
+    tx = 26 + idx * 112
     sheet.alpha_composite(small, (tx, bar_y + 38))
     draw.text((tx + 40, bar_y + 46), iid, fill=(225, 228, 235, 255))
 
@@ -387,6 +405,7 @@ Iconițe unitare pentru ecosistemul **SCOC** (`#08090B` carbon squircle + benzi 
 | **NBTEvo Tool** | Amber `#F59E0B` (Chip ECU + cheie) | `ico/nbtevo-tool.ico` | `svg/nbtevo-tool.svg` |
 | **iDrive Emulator** | Emerald `#10B981` (Controller + display) | `ico/idrive-emulator.ico` | `svg/idrive-emulator.svg` |
 | **SCOC Effects** | Violet→Red `#A855F7→#E4002B` (Sparkle) | `ico/scoc-effects.ico` | `svg/scoc-effects.svg` |
+| **ScocCode** | Lime `#A3E635` (Mufă OBD-II + semnal diagnoză) | `ico/scoccode.ico` | `svg/scoccode.svg` |
 
 Fiecare `.ico` conține mărimile `16, 24, 32, 48, 64, 128, 256` px, iar `png/<app>/` conține variante RGBA transparente la `16..512` px.
 Deschide `preview.html` în browser pentru galeria interactivă.
